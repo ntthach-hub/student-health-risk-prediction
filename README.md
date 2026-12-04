@@ -1,12 +1,12 @@
 # Predicting Student Health Risk — End-to-End ML & Explainability
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://student-health-risk-prediction.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://student-health-risk-prediction-knu6hpfwuzuxdkjzrcmpbp.streamlit.app)
 [![Kaggle Competition](https://img.shields.io/badge/Kaggle-Playground%20S6E7-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/playground-series-s6e7)
 [![Balanced Accuracy](https://img.shields.io/badge/Public%20LB%20Balanced%20Acc-0.94984-10B981)](#model-progression)
 [![5-Fold CV](https://img.shields.io/badge/5--Fold%20CV-0.94930-2563EB)](#model-progression)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#quick-start)
 
-> **Live Interactive Demo:** Try the deployed app on Streamlit Community Cloud *(deploy `app.py` from this repo and update the badge URL above with your live link)* — leave **any** survey field blank to watch the MNAR `_is_missing` flags and live TreeSHAP waterfall respond in real time.
+> **Live Interactive Demo:** [**Open Student Health Risk Predictor on Streamlit Cloud →**](https://student-health-risk-prediction-knu6hpfwuzuxdkjzrcmpbp.streamlit.app) — leave **any** survey field blank to watch the MNAR `_is_missing` flags and live TreeSHAP waterfall respond in real time.
 
 ---
 
@@ -97,10 +97,8 @@ python -m src.train     # Reproduces 100% parity with engineered_train.csv & exp
 python -m src.explain   # Generates Confusion Matrix + Global & Local TreeSHAP plots in docs/images/
 ```
 
-### 5. Deploy Free on Streamlit Community Cloud
-1. Push this repository (including `app.py`, `requirements.txt`, `src/`, `models/`, and `docs/images/`) to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io) → **New app** → select repository `ntthach-hub/student-health-risk-prediction`, branch `main`, main file path `app.py`.
-3. Click **Deploy** and replace the badge link at the top of this `README.md` with your live `*.streamlit.app` URL.
+### 5. Live Deployment (Streamlit Community Cloud)
+Deployed directly from `main` (`app.py`): **[https://student-health-risk-prediction-knu6hpfwuzuxdkjzrcmpbp.streamlit.app](https://student-health-risk-prediction-knu6hpfwuzuxdkjzrcmpbp.streamlit.app)**
 
 ---
 
