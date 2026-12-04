@@ -120,7 +120,7 @@ Why the gap, and why it's expected here (not a bug):
   fold), while the CV estimate is necessarily based on models trained on
   ~80% of the data per fold — the CV number is a slightly
   pessimistic-but-close estimate, not a promise.
-- A ~0.004 point gap (0.9493 → 0.949) is an EXTREMELY tight match — much
+- A ~0.0003 point gap (0.94930 → 0.949) is an EXTREMELY tight match — much
   closer than typical, and nowhere near the earlier 0.965-vs-0.855 gap
   that turned out to be a real metric mismatch bug (see #3). No further
   debugging needed for a gap this size — if anything, this tight a match
@@ -192,7 +192,7 @@ Difference between 3 and 7 seeds is within noise (0.00005) — **kept
 | Baseline preprocessing only | 0.859 (majority-class floor) | — |
 | + class weighting (CatBoost) | 0.9086 | 0.9059 |
 | + missing-value flags (all columns) | 0.9492 | — |
-| + light hyperparameter tuning | ~0.953 | 0.949 |
+| + light hyperparameter tuning | 0.94930 | 0.949 |
 | + seed averaging (N=3), final | — | **0.94984** |
 
 **What was tried and explicitly ruled out (documented, not just skipped):**

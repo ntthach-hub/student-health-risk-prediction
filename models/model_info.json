@@ -1,0 +1,20 @@
+{
+  "model_type": "CatBoostClassifier",
+  "class_names": [
+    "fit",
+    "at-risk",
+    "unhealthy"
+  ],
+  "n_features": 29,
+  "params": {
+    "iterations": 1500,
+    "learning_rate": 0.03,
+    "depth": 8,
+    "auto_class_weights": "Balanced",
+    "random_state": 42,
+    "n_seeds": 1
+  },
+  "cv_balanced_accuracy": 0.9493,
+  "kaggle_public_lb": 0.94984,
+  "train_rows": 690088
+}

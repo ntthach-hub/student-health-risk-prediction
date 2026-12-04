@@ -41,4 +41,4 @@ Reads: processed_train.csv, processed_test.csv, train.csv/test.csv (raw, for mis
 
 ## 06_Final_Submission.ipynb
 
-Reads: engineered_train.csv, engineered_test.csv Writes: submission/submission_final.csv Purpose: confirm the engineered feature set on full CV, light hyperparameter tuning pass (depth/learning_rate), train CatBoost on 100% of training data, export the official submission. Final CV: ~0.953 balanced accuracy. Public leaderboard: 0.949. See decisions.md #6 for the CV-vs-leaderboard gap discussion.
+Reads: engineered_train.csv, engineered_test.csv Writes: submission/submission_final.csv Purpose: confirm the engineered feature set on full CV, light hyperparameter tuning pass (depth/learning_rate), train CatBoost on 100% of training data (with 3-seed probability averaging), export the official submission. Final CV: 0.94930 balanced accuracy. Public leaderboard: 0.949 (single seed) / 0.94984 (N=3 seed averaging). See decisions.md #6 and #9 for details.

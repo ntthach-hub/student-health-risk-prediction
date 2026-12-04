@@ -1,0 +1,120 @@
+{
+  "top_10_global_shap": [
+    {
+      "feature": "sleep_duration",
+      "display_name": "Sleep Duration (hrs)",
+      "total_mean_abs_shap": 3.0191,
+      "fit": 0.8461,
+      "at-risk": 0.8324,
+      "unhealthy": 1.3406
+    },
+    {
+      "feature": "stress_level",
+      "display_name": "Stress Level (0=Low, 2=High)",
+      "total_mean_abs_shap": 2.768,
+      "fit": 0.8174,
+      "at-risk": 0.9613,
+      "unhealthy": 0.9893
+    },
+    {
+      "feature": "physical_activity_level",
+      "display_name": "Physical Activity (0=Sed., 2=Active)",
+      "total_mean_abs_shap": 1.489,
+      "fit": 0.7445,
+      "at-risk": 0.5796,
+      "unhealthy": 0.1649
+    },
+    {
+      "feature": "bmi",
+      "display_name": "BMI (kg/m\u00b2)",
+      "total_mean_abs_shap": 1.4727,
+      "fit": 0.5195,
+      "at-risk": 0.331,
+      "unhealthy": 0.6222
+    },
+    {
+      "feature": "smoking_alcohol_yes",
+      "display_name": "Smoking/Alcohol: Yes",
+      "total_mean_abs_shap": 0.5667,
+      "fit": 0.2801,
+      "at-risk": 0.0112,
+      "unhealthy": 0.2754
+    },
+    {
+      "feature": "stress_level_is_missing",
+      "display_name": "Stress Level [MISSING FLAG]",
+      "total_mean_abs_shap": 0.2865,
+      "fit": 0.0939,
+      "at-risk": 0.0895,
+      "unhealthy": 0.1031
+    },
+    {
+      "feature": "sleep_duration_is_missing",
+      "display_name": "Sleep Duration [MISSING FLAG]",
+      "total_mean_abs_shap": 0.2182,
+      "fit": 0.0783,
+      "at-risk": 0.0424,
+      "unhealthy": 0.0975
+    },
+    {
+      "feature": "exercise_duration",
+      "display_name": "Exercise Duration (min)",
+      "total_mean_abs_shap": 0.1883,
+      "fit": 0.0849,
+      "at-risk": 0.0535,
+      "unhealthy": 0.05
+    },
+    {
+      "feature": "step_count",
+      "display_name": "Daily Step Count",
+      "total_mean_abs_shap": 0.1746,
+      "fit": 0.0832,
+      "at-risk": 0.0405,
+      "unhealthy": 0.0509
+    },
+    {
+      "feature": "sleep_quality",
+      "display_name": "Sleep Quality (0=Poor, 2=Good)",
+      "total_mean_abs_shap": 0.171,
+      "fit": 0.0637,
+      "at-risk": 0.0317,
+      "unhealthy": 0.0755
+    }
+  ],
+  "waterfall_example": {
+    "student_id": 100147,
+    "probabilities": {
+      "fit": 0.0004,
+      "at-risk": 0.1143,
+      "unhealthy": 0.8853
+    },
+    "base_value_unhealthy": -0.1729,
+    "final_log_odds_unhealthy": 3.2534,
+    "missing_fields": [
+      "stress_level",
+      "smoking_alcohol"
+    ],
+    "top_5_contributions": [
+      {
+        "label": "Sleep Duration (hrs) = 5.6",
+        "shap_value": 1.997
+      },
+      {
+        "label": "Stress Level [MISSING FLAG] = MISSING (1)",
+        "shap_value": 1.238
+      },
+      {
+        "label": "Stress Level (0=Low, 2=High) = imputed=1",
+        "shap_value": -1.0339
+      },
+      {
+        "label": "Smoking/Alcohol: Yes = Yes (1)",
+        "shap_value": 0.3696
+      },
+      {
+        "label": "Physical Activity (0=Sed., 2=Active) = sedentary (0)",
+        "shap_value": 0.1921
+      }
+    ]
+  }
+}

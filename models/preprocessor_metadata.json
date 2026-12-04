@@ -1,0 +1,133 @@
+{
+  "num_medians": {
+    "sleep_duration": 6.99,
+    "heart_rate": 75.1,
+    "bmi": 22.99,
+    "calorie_expenditure": 2241.0,
+    "step_count": 8856.0,
+    "exercise_duration": 39.4,
+    "water_intake": 2.17
+  },
+  "cat_modes": {
+    "diet_type": "veg",
+    "stress_level": "medium",
+    "sleep_quality": "average",
+    "physical_activity_level": "moderate",
+    "smoking_alcohol": "yes",
+    "gender": "male"
+  },
+  "num_ranges": {
+    "sleep_duration": {
+      "min": 3.0,
+      "p01": 4.19,
+      "median": 6.99,
+      "p99": 9.92,
+      "max": 10.0
+    },
+    "heart_rate": {
+      "min": 50.0,
+      "p01": 56.3,
+      "median": 75.1,
+      "p99": 93.7,
+      "max": 107.7
+    },
+    "bmi": {
+      "min": 16.0,
+      "p01": 17.15,
+      "median": 22.99,
+      "p99": 28.84,
+      "max": 34.82
+    },
+    "calorie_expenditure": {
+      "min": 1200.0,
+      "p01": 1404.0,
+      "median": 2241.0,
+      "p99": 2979.0,
+      "max": 3580.0
+    },
+    "step_count": {
+      "min": 1002.0,
+      "p01": 1211.0,
+      "median": 8856.0,
+      "p99": 14762.0,
+      "max": 14999.0
+    },
+    "exercise_duration": {
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 39.4,
+      "p99": 67.4,
+      "max": 99.8
+    },
+    "water_intake": {
+      "min": 0.5,
+      "p01": 0.86,
+      "median": 2.17,
+      "p99": 3.44,
+      "max": 4.72
+    }
+  },
+  "missing_rates_pct": {
+    "sleep_duration": 11.01,
+    "heart_rate": 1.14,
+    "bmi": 2.01,
+    "calorie_expenditure": 7.66,
+    "step_count": 2.02,
+    "exercise_duration": 1.0,
+    "water_intake": 6.3,
+    "diet_type": 1.0,
+    "stress_level": 12.0,
+    "sleep_quality": 8.45,
+    "physical_activity_level": 5.31,
+    "smoking_alcohol": 4.14,
+    "gender": 3.1
+  },
+  "feature_columns": [
+    "sleep_duration",
+    "heart_rate",
+    "bmi",
+    "calorie_expenditure",
+    "step_count",
+    "exercise_duration",
+    "water_intake",
+    "stress_level",
+    "sleep_quality",
+    "physical_activity_level",
+    "diet_type_non-veg",
+    "diet_type_veg",
+    "smoking_alcohol_occasional",
+    "smoking_alcohol_yes",
+    "gender_male",
+    "gender_other",
+    "stress_level_is_missing",
+    "sleep_duration_is_missing",
+    "sleep_quality_is_missing",
+    "calorie_expenditure_is_missing",
+    "water_intake_is_missing",
+    "physical_activity_level_is_missing",
+    "smoking_alcohol_is_missing",
+    "gender_is_missing",
+    "step_count_is_missing",
+    "bmi_is_missing",
+    "heart_rate_is_missing",
+    "exercise_duration_is_missing",
+    "diet_type_is_missing"
+  ],
+  "class_names": [
+    "fit",
+    "at-risk",
+    "unhealthy"
+  ],
+  "model_params": {
+    "iterations": 1500,
+    "learning_rate": 0.03,
+    "depth": 8,
+    "auto_class_weights": "Balanced",
+    "random_state": 42,
+    "n_seeds": 1
+  },
+  "cv_balanced_accuracy": 0.9493,
+  "kaggle_public_lb_single": 0.949,
+  "kaggle_public_lb_seed_avg_3": 0.94984,
+  "train_rows": 690088
+}
